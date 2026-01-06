@@ -1,0 +1,162 @@
+body {
+    background-color: #0f0f1a;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    overflow: hidden;
+    transition: background-color 0.8s ease;
+}
+
+.game-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+h1 {
+    color: #00ff88;
+    text-shadow: 0 0 10px #00ff88, 0 0 20px #00ff88;
+    letter-spacing: 5px;
+    margin-right: 150px;
+    margin-bottom: 20px;
+}
+
+.main-game-area {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.canvas-container {
+    position: relative; 
+    width: 400px;
+    height: 400px;
+}
+canvas {
+    background-color: #000;
+    border: 3px solid #333;
+    border-radius: 10px;
+    box-shadow: 0 0 30px rgba(0, 255, 136, 0.2);
+    transition: all 0.2s ease-in-out;
+}
+
+.canvas-flash {
+    box-shadow: 0 0 60px rgba(255, 51, 102, 0.8) !important;
+    border-color: #ff3366 !important;
+}
+
+#rulesOverlay, #startOverlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.95); /* Arkadaki oyunu gizlemek için koyu fon */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    z-index: 20; /* Kurallar en üstte dursun */
+}
+
+#startBtn {
+    padding: 15px 30px;
+    font-size: 20px;
+    background: transparent;
+    color: #00ff88;
+    border: 2px solid #00ff88;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    box-shadow: 0 0 10px #00ff88;
+    transition: 0.3s;
+}
+
+#startBtn:hover {
+    background: #00ff88;
+    color: #000;
+    box-shadow: 0 0 30px #00ff88;
+}
+
+/* Yan Panel Tasarımı */
+.side-panel {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.panel-box {
+    background: #000;
+    border: 2px solid #333;
+    padding: 15px;
+    border-radius: 10px;
+    width: 120px;
+    text-align: center;
+}
+
+.panel-box p {
+    margin: 0;
+    font-size: 12px;
+    color: #888;
+    text-transform: uppercase;
+}
+
+.panel-box span {
+    display: block;
+    font-size: 28px;
+    font-weight: bold;
+    margin-top: 5px;
+}
+
+.rules-content {
+    text-align: center;
+    padding: 20px;
+    color: #fff;
+}
+.rules-content h2 {
+    color: #ff3366; /* Neon Pembe */
+    text-shadow: 0 0 10px #ff3366;
+    margin-bottom: 20px;
+}
+
+.rules-content ul {
+    list-style: none;
+    padding: 0;
+    text-align: left;
+    margin-bottom: 25px;
+    line-height: 1.8;
+}
+
+.rules-content ul li::before {
+    content: "⚡ ";
+    color: #00ff88;
+}
+
+#rulesBtn {
+    margin-top: 20px;
+    padding: 10px 25px;
+    border: 2px solid #ffd700;
+    background: transparent;
+    color: #ffd700;
+    cursor: pointer;
+    font-weight: bold;
+    box-shadow: 0 0 10px #ffd700;
+}
+
+#rulesBtn:hover {
+    background: #ffd700;
+    color: #000;
+    box-shadow: 0 0 20px #ffd700;
+}
+
+#currentScore { color: #00ff88; text-shadow: 0 0 10px #00ff88; }
+#highScore { color: #ffd700; text-shadow: 0 0 10px #ffd700; }
+
+@media (max-width: 600px) {
+    .main-game-area { flex-direction: column; align-items: center; }
+}

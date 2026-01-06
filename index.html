@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neon Snake Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game-wrapper">
+        <h1>NEON SNAKE</h1>
+        
+        <div class="main-game-area">
+            <div class="canvas-container">
+                <div id="rulesOverlay">
+                    <div class="rules-content">
+                        <h2>OYUN KURALLARI</h2>
+                        <ul>
+                            <li>Yılanı ok tuşları ile hareket ettir.</li>
+                            <li>Yemleri yiyerek puanları kap.</li>
+                            <li>Aman ha duvara ya da kendine çarpma! Baştan başlamak zorunda kalmanı istemeyiz</li>
+                            <li>Yedikçe <b>hızlanacaksın</b>, hazır ol!</li>
+                            <li>İyi Eğlenceleeerr!!!!</li>
+
+                        </ul>
+                        <button id="rulesBtn">ANLADIM</button>
+                    </div>
+                </div>
+
+                <div id="startOverlay" style="display: none;">
+                    <button id="startBtn">OYUNA BAŞLA</button>
+                </div>
+
+                <canvas id="gameCanvas" width="400" height="400"></canvas>
+            </div>
+
+            <div class="side-panel">
+                <div class="panel-box">
+                    <p>SKOR</p>
+                    <span id="currentScore">0</span>
+                </div>
+                <div class="panel-box">
+                    <p>REKOR</p>
+                    <span id="highScore">0</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
